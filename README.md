@@ -4,8 +4,8 @@ A simple and fun travel packing manager built with **React**. Add items, mark th
 
 ## 🚀 Live Demo
 
-👉 **Netlify Deployment:** _coming soon_  
-👉 **GitHub Repository:** _Link to add_
+👉 **Netlify Deployment:** [Far Away](https://github.com/T-Ahish/far-away/)
+👉 **GitHub Repository:** [Far Away](https://ahish-far-away-travel-list.netlify.app/)
 
 ## 🎯 Features
 
